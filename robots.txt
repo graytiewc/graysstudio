@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grays-studio.example/sitemap.xml
